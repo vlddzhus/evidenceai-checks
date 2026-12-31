@@ -1,6 +1,17 @@
-// Only additional public invitation links to @EvidenceAI belong here.
-// Keys by page and source. Blank entries use the public channel, attribution is unavailable.
+// Public invitation links created for the two active GitHub paths.
 window.routes = {
-  list:{web:"",vk:"",beta:"",share:"",gh:""},
-  agent:{web:"",vk:"",beta:"",share:"",gh:""}
+  "list": {
+    "web": "",
+    "vk": "",
+    "beta": "",
+    "share": "",
+    "gh": "https://t.me/+WeTIh7nqIFk0NTZi"
+  },
+  "agent": {
+    "web": "",
+    "vk": "",
+    "beta": "",
+    "share": "",
+    "gh": "https://t.me/+v45Q8pdKO_U2YmMy"
+  }
 };
