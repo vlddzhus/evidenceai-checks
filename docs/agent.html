@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Проверить ИИ-агента на потере условий в чате · Промт и последствия</title>
+<meta name="description" content="Две контрольные партии по 12 строк. Проверьте, как агент справляется с отменой заказа, пропусками и похожими номерами.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="routes.js"></script><script defer src="app.js"></script>
+</head><body data-mode="agent"><main>
+<nav><b><span class="sign"></span>Промт и последствия</b><a href="index.html">Сверить два списка ↗</a></nav>
+<noscript>Для сравнения списков включи JavaScript в браузере.</noscript><div class="kick">Проверка 02 &nbsp; / &nbsp; Контекст</div>
+<h1>Агент помнит, что заказ <mark>отменили?</mark></h1>
+<p class="lead">Отправь ему вымышленный журнал из 12 строк. Вставь ответ сюда. Попробуй тот же тест в новом чате и сравни.</p>
+<div class="box">
+<div class="flex"><strong>Партия</strong><button class="pack" id="packA" aria-pressed="true">A</button><button class="pack" id="packB" aria-pressed="false">B</button><button class="hot" id="copy">Скопировать задание</button></div>
+<div class="status" id="copyStatus" aria-live="polite"></div><details><summary>Посмотреть задание</summary><pre id="prompt"></pre></details>
+<label for="given">Ответ агента</label>
+<textarea autocapitalize="off" autocomplete="off" spellcheck="false" id="given" placeholder="Вставь только результат этого теста, по одному ID в строке"></textarea>
+<section><button class="primary" id="check">Проверить ответ</button><button id="clear">Очистить</button></section>
+<div id="result" aria-live="polite" hidden></div>
+<details id="reveal"><summary>Эталон для этой партии</summary><pre id="answer"></pre><p class="small">Берём последнее состояние каждого ID. Оставляем готовые заказы с суммой от 1 до 500 включительно. Лишние строки и повторы считаются ошибками. Порядок и пробелы по краям не важны.</p></details></div>
+<details><summary>Как сравнить чаты честно</summary>
+<p>Возьми два чата с одинаковой моделью и настройками. Один после реальной длинной работы, другой чистый. В каждом дай одну и ту же партию. Не подсказывай ответ. Сохрани версию, длину истории, пропуски и лишние ID.</p>
+<p>Повтори на независимой паре чатов с партией B. Во второй раз начни со свежего чата. Не используй один чат дважды для одного набора. Один промах ещё не объясняет причину. Пустой ответ запиши отдельно как сбой.</p></details>
+<div class="note"><h2>Что получает второй агент</h2><p>Если зовёшь другого агента, проверь, передались ли условия. В одном из разобранных режимов Qwen Code передавал Codex только текущий запрос.</p>
+<div class="flex"><a href="https://t.me/EvidenceAI/168" rel="noreferrer" target="_blank">Разбор передачи задачи ↗</a><a href="index.html">Сверить свои списки →</a></div></div><footer><a class="button" id="share" target="_blank" rel="noreferrer" hidden>Поделиться задачей в Telegram ↗</a><a href="https://t.me/EvidenceAI" id="channel" rel="noreferrer" target="_blank">Канал автора в Telegram ↗</a></footer>
+<p class="small" id="shareHint">В ссылке только учебная задача. Вставленный текст остаётся в этом окне.</p>
+<p class="small">Расчёт выполняется в браузере. Страница не отправляет содержимое полей и не ведёт аналитику. Хостинг может вести технические журналы посещений.</p>
+</main></body></html>
