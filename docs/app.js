@@ -1,7 +1,7 @@
 'use strict';
 const byId=id=>document.getElementById(id);
 const mode=document.body.dataset.mode;
-const sources=['vk','beta','share','gh'];
+const sources=['vk','beta','share','gh','dsrupt','skill'];
 let source=new URLSearchParams(location.search).get('src');
 if(!sources.includes(source)) source='web';
 if(source!=='web'){
